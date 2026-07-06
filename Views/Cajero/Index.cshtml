@@ -1,0 +1,156 @@
+﻿@model minimarket3b.Models.CajeroInicioViewModel
+
+@{
+    Layout = null;
+    var nombreUsuario = Context.Session.GetString("NombreUsuario");
+    var totalPagos = Model.VentasEfectivo + Model.VentasTarjeta;
+    var pctEfectivo = totalPagos > 0 ? Math.Round((double)Model.VentasEfectivo / totalPagos * 100) : 0;
+    var pctTarjeta = totalPagos > 0 ? Math.Round((double)Model.VentasTarjeta / totalPagos * 100) : 0;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Panel Cajero</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="~/css/cajero.css" />
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <nav class="sidebar-cajero">
+        <div class="logo-cajero">
+            <img src="~/image/logocajero.jpeg" alt="Logo" />
+        </div>
+
+        <div class="menu-cajero">
+            <a asp-controller="Cajero" asp-action="Index" class="active" title="Inicio">
+                <i class="bi bi-house-door-fill"></i>
+            </a>
+            <a asp-controller="Venta" asp-action="Index" title="Ventas">
+                <i class="bi bi-cart3"></i>
+            </a>
+            <a asp-controller="Inventario" asp-action="Index" title="Inventario">
+                <i class="bi bi-clipboard-data"></i>
+            </a>
+        </div>
+
+        <a asp-controller="Login" asp-action="Index" class="salir-cajero" title="Cerrar sesión">
+            <i class="bi bi-box-arrow-right"></i>
+        </a>
+    </nav>
+
+    <!-- CONTENIDO -->
+
+    <div class="contenido">
+
+        <div class="ic-saludo">
+            <h1>Hola, @nombreUsuario 👋</h1>
+            <p>@DateTime.Now.ToString("dddd d 'de' MMMM, yyyy", new System.Globalization.CultureInfo("es-PE"))</p>
+        </div>
+
+        <div class="ic-cards">
+            <div class="ic-card accent">
+                <div class="label">VENDIDO HOY</div>
+                <div class="value">S/ @Model.VendidoHoy.ToString("N2")</div>
+            </div>
+            <div class="ic-card">
+                <div class="label">VENTAS REALIZADAS</div>
+                <div class="value">@Model.VentasRealizadas</div>
+            </div>
+            <div class="ic-card">
+                <div class="label">PRODUCTOS VENDIDOS</div>
+                <div class="value">@Model.ProductosVendidos</div>
+            </div>
+        </div>
+
+        <div class="ic-row">
+            <div class="ic-panel">
+                <div class="titulo">Métodos de pago</div>
+
+                @if (totalPagos > 0)
+                {
+                    <div style="position:relative;height:150px;">
+                        <canvas id="donaPago" role="img" aria-label="Métodos de pago: Efectivo @pctEfectivo%, Tarjeta @pctTarjeta%"></canvas>
+                    </div>
+                    <div class="leyenda">
+                        <span><span class="dot" style="background:#fb6f4c;"></span>Efectivo @pctEfectivo%</span>
+                        <span><span class="dot" style="background:#ffcab2;"></span>Tarjeta @pctTarjeta%</span>
+                    </div>
+                }
+                else
+                {
+                    <p style="color:#8a8f9c; font-size:13px;">Aún no hay ventas registradas hoy</p>
+                }
+            </div>
+
+            <div class="ic-panel">
+                <div class="titulo">🧾 Últimas ventas</div>
+
+                @if (Model.UltimasVentas.Any())
+                {
+                    foreach (var venta in Model.UltimasVentas)
+                    {
+                        <div class="ic-item">
+                            <span>Venta #@venta.IdVenta <span class="hora">@venta.Fecha.ToString("hh:mm tt")</span></span>
+                            <b>S/@venta.Total.ToString("N2")</b>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p style="color:#8a8f9c; font-size:13px;">Sin ventas aún</p>
+                }
+            </div>
+        </div>
+
+        <div class="ic-panel">
+            <div class="titulo">⚠ Stock bajo</div>
+
+            @if (Model.StockBajo.Any())
+            {
+                foreach (var producto in Model.StockBajo)
+                {
+                    <div class="ic-item">
+                        <span>@producto.Nombre</span>
+                        <b>@producto.Stock uds</b>
+                    </div>
+                }
+            }
+            else
+            {
+                <p style="color:#8a8f9c; font-size:13px;">Todo el stock está en buen nivel</p>
+            }
+        </div>
+
+    </div>
+
+    @if (totalPagos > 0)
+    {
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script>
+            new Chart(document.getElementById('donaPago'), {
+            type: 'doughnut',
+            data: {
+            labels: ['Efectivo', 'Tarjeta'],
+            datasets: [{
+            data: [@Model.VentasEfectivo, @Model.VentasTarjeta],
+            backgroundColor: ['#fb6f4c', '#ffcab2'],
+            borderWidth: 0
+            }]
+            },
+            options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '65%',
+            plugins: { legend: { display: false } }
+            }
+            });
+        </script>
+    }
+
+</body>
+</html>

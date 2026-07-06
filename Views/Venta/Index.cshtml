@@ -1,0 +1,208 @@
+﻿@model List<minimarket3b.Models.Producto>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Panel Cajero - Ventas</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="~/css/cajero.css" />
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <nav class="sidebar-cajero">
+        <div class="logo-cajero">
+            <img src="~/image/logocajero.jpeg" alt="Logo" />
+        </div>
+
+        <div class="menu-cajero">
+            <a asp-controller="Cajero" asp-action="Index" title="Inicio">
+                <i class="bi bi-house-door-fill"></i>
+            </a>
+            <a asp-controller="Venta" asp-action="Index" class="active" title="Ventas">
+                <i class="bi bi-cart3"></i>
+            </a>
+            <a asp-controller="Inventario" asp-action="Index" title="Inventario">
+                <i class="bi bi-clipboard-data"></i>
+            </a>
+        </div>
+
+        <a asp-controller="Login" asp-action="Index" class="salir-cajero" title="Cerrar sesión">
+            <i class="bi bi-box-arrow-right"></i>
+        </a>
+    </nav>
+
+    <!-- CONTENIDO -->
+
+    <div class="contenido">
+
+        <div class="contenedor">
+
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-izquierda">
+
+                <div class="banner-carrusel">
+                    <img src="~/image/lo1.jpeg" class="banner-img active" alt="Banner 1" />
+                    <img src="~/image/lo2.jpeg" class="banner-img" alt="Banner 2" />
+                    <img src="~/image/lo3.jpeg" class="banner-img" alt="Banner 3" />
+
+                    <div class="banner-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                </div>
+
+                <div class="fila-buscador">
+                    <span class="titulo-productos">Productos a Vender</span>
+
+                    <input type="text"
+                           class="busqueda"
+                           placeholder="Buscar productos..." />
+                </div>
+
+                <div class="categorias">
+                    <button class="categoria-btn active" data-categoria="todos">
+                        <i class="bi bi-grid-fill"></i>
+                        <span>Todos</span>
+                    </button>
+
+                    @foreach (var categoria in ViewBag.Categorias)
+                    {
+                        <button class="categoria-btn" data-categoria="@categoria.IdCategoria">
+                            <i class="bi bi-tag-fill"></i>
+                            <span>@categoria.Nombre</span>
+                        </button>
+                    }
+                </div>
+
+                <!-- PRODUCTOS -->
+
+                <div class="productos-contenedor">
+                    <div class="productos">
+
+                        @foreach (var producto in Model)
+                        {
+                            <div class="card producto-card"
+                                 data-id="@producto.IdProducto"
+                                 data-nombre="@producto.Nombre"
+                                 data-precio="@producto.Precio.ToString(System.Globalization.CultureInfo.InvariantCulture)"
+                                 data-categoria="@producto.IdCategoria">
+
+                                <img src="https://cdn-icons-png.flaticon.com/512/2553/2553691.png" />
+
+                                <div class="nombre">
+                                    @producto.Nombre
+                                </div>
+
+                                <div class="precio">
+                                    S/@producto.Precio
+                                </div>
+
+                            </div>
+                        }
+                    </div>
+                </div>                
+            </div>
+
+            <!-- CARRITO -->
+
+            <div class="carrito">
+
+                <div class="titulo">
+                    Carrito de Compra
+                </div>
+
+                <div id="listaCarrito">
+                </div>
+
+                <div class="metodo-pago">
+
+                    <p>Método de Pago</p>
+
+                    <div class="opciones-pago">
+                        <button class="pago" type="button" data-metodo="Efectivo" onclick="seleccionarMetodoPago('Efectivo')">
+                            💵 Efectivo
+                        </button>
+
+                        <button class="pago" type="button" data-metodo="Tarjeta" onclick="seleccionarMetodoPago('Tarjeta')">
+                            💳 Tarjeta
+                        </button>
+                    </div>
+
+                </div>
+
+                <div id="panelPago" style="display: none;">
+
+                    <div class="resumen">
+
+                        <div class="fila">
+                            <span>Recibido</span>
+
+                            <input type="number"
+                                   id="recibido"
+                                   placeholder="S/0.00"
+                                   oninput="calcularVuelto()" />
+                        </div>
+
+                        <div class="fila total">
+                            <span>Vuelto</span>
+                            <span id="vuelto">S/0.00</span>
+                        </div>
+
+                        <div class="fila total">
+                            <span>Total</span>
+                            <span id="total">S/0.00</span>
+                        </div>
+
+                    </div>
+
+                    <button class="boton" type="button" onclick="registrarVenta()">
+                        + Registrar Venta
+                    </button>
+
+                </div>
+
+                <div id="panelPagoTarjeta" style="display: none;">
+
+                    <div class="resumen">
+
+                        <div class="fila">
+                            <span>Nro. Tarjeta</span>
+
+                            <input type="text"
+                                   id="nroTarjeta"
+                                   placeholder="**** **** **** ****"
+                                   maxlength="19" />
+                        </div>
+
+                        <div class="fila total">
+                            <span>Total</span>
+                            <span id="totalTarjeta">S/0.00</span>
+                        </div>
+
+                    </div>
+
+                    <button class="boton" type="button" onclick="registrarVenta()">
+                        + Registrar Venta
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="~/js/cajero.js"></script>
+
+</body>
+</html>

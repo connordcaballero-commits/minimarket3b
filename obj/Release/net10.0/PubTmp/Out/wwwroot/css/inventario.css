@@ -1,0 +1,96 @@
+﻿body {
+    font-family: Arial;
+    padding: 30px;
+    background: #f3f4f6;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th {
+    background: black;
+    color: white;
+}
+
+td {
+    border-bottom: 1px solid #ddd;
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+}
+
+tr:hover {
+    background: #f5f5f5;
+}
+
+/* MENU IZQUIERDO */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 270px;
+    height: 100vh;
+    background: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 120px;
+}
+
+.perfil {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #bfc7d5;
+    margin-bottom: 50px;
+}
+
+.info-usuario {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.nombre-usuario {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.rol-usuario {
+    color: #bfbfbf;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.menu {
+    width: 100%;
+}
+
+    .menu a {
+        display: block;
+        width: 80%;
+        padding: 12px;
+        background: #8a8a8a;
+        color: white;
+        text-decoration: none;
+        margin: 0 auto 15px auto;
+        font-size: 18px;
+        text-align: center;
+        border-radius: 8px;
+    }
+/*nose q poner*/
+.contenedor {
+    margin-left: 260px;
+    padding: 20px;
+}

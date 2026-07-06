@@ -1,0 +1,35 @@
+﻿@model minimarket3b.Models.Producto
+
+<h2>Editar Producto</h2>
+
+<form asp-action="Edit" method="post">
+
+    <input type="hidden" asp-for="IdProducto" />
+
+    <div>
+        <label>Nombre</label>
+        <input asp-for="Nombre" />
+    </div>
+
+    <div>
+        <label>Código</label>
+        <input asp-for="Codigo" />
+    </div>
+
+    <div>
+        <label>Precio</label>
+        <input asp-for="Precio" />
+    </div>
+
+    <div>
+        <label>Stock</label>
+        <input asp-for="Stock" />
+    </div>
+
+    <br>
+
+    <button type="submit">
+        Guardar Cambios
+    </button>
+
+</form>

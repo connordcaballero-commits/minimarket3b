@@ -1,0 +1,113 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    padding: 30px;
+    background: #f3f4f6;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border: 2px solid #f6c9b6;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #f6c9b6;
+    color: white;
+}
+
+td {
+    border-bottom: 1px solid #f6c9b6;
+}
+
+th, td {
+    text-align: center;
+    padding: 12px;
+}
+
+tr:hover {
+    background: #fdece6;
+}
+
+/* MENU CAJERO */
+
+.sidebar-cajero {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    bottom: 20px;
+    width: 76px;
+    background: #ffffff;
+    border: 2px solid #f6c9b6;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px 0;
+    z-index: 1000;
+}
+
+.logo-cajero {
+    margin-bottom: 28px;
+}
+
+.logo-cajero img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.menu-cajero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+    .menu-cajero a,
+    .salir-cajero {
+        width: 42px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        color: #c9ccd6;
+        font-size: 19px;
+        text-decoration: none;
+        transition: background 0.2s, color 0.2s;
+    }
+
+        .menu-cajero a:hover,
+        .salir-cajero:hover {
+            background: #fdece6;
+            color: #fb6f4c;
+        }
+
+        .menu-cajero a.active {
+            background: #fb6f4c;
+            color: #ffffff;
+        }
+
+.salir-cajero {
+    margin-top: auto;
+}
+
+/* CONTENIDO */
+
+.contenido {
+    margin-left: 132px;
+    padding: 20px;
+}

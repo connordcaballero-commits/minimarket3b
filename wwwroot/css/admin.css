@@ -1,0 +1,133 @@
+﻿/* MENU IZQUIERDO */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 80px;
+    height: 100vh;
+    background: #14192b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+    overflow: hidden;
+    transition: width 0.35s ease;
+    border-right: 1px solid #333c5e;
+    z-index: 1000;
+}
+
+.sidebar:hover {
+    width: 250px;
+}
+
+.sidebar-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px 30px;
+    white-space: nowrap;
+}
+
+.perfil {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: #4F46E5;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.info-usuario {
+    text-align: left;
+    opacity: 0;
+    transition: opacity 0.25s;
+}
+
+.sidebar:hover .info-usuario {
+    opacity: 1;
+    transition: opacity 0.4s 0.1s;
+}
+
+.nombre-usuario {
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.rol-usuario {
+    color: #9aa0b4;
+    font-size: 13px;
+    margin-top: 2px;
+    white-space: nowrap;
+}
+
+.menu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 22px;
+    color: #9aa0b4;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 15px;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+    transition: background 0.2s, color 0.2s;
+}
+
+.menu a i {
+    font-size: 19px;
+    flex-shrink: 0;
+    width: 22px;
+    text-align: center;
+}
+
+.menu a span {
+    opacity: 0;
+    transition: opacity 0.25s;
+}
+
+.sidebar:hover .menu a span {
+    opacity: 1;
+    transition: opacity 0.4s 0.1s;
+}
+
+.menu a:hover {
+    background: rgba(255,255,255,0.06);
+    color: white;
+}
+
+.menu a.active {
+    background: rgba(79,70,229,0.18);
+    color: white;
+    border-left: 3px solid #4F46E5;
+}
+.contenido {
+    margin-left: 80px;
+    padding: 30px;
+    background: #14192b;
+    color: white;
+    min-height: 100vh;
+    transition: margin-left 0.35s ease;
+}
+.sidebar:hover ~ .contenido {
+    margin-left: 250px;
+}
+body {
+    margin: 0;
+    background: #14192b;
+}

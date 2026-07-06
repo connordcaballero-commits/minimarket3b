@@ -1,0 +1,77 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+.contenedor {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-login {
+    width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.icono {
+    width: 80px;
+    height: 80px;
+    background: red;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 35px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    color: #111827;
+}
+
+label {
+    font-weight: bold;
+    color: #374151;
+}
+
+.input-box {
+    background: #f3f4f6;
+    border-radius: 8px;
+    padding: 14px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+}
+
+    .input-box input {
+        width: 100%;
+        border: none;
+        outline: none;
+        background: transparent;
+        font-size: 15px;
+    }
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: red;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    button:hover {
+        background: darkred;
+    }

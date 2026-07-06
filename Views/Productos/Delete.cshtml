@@ -1,0 +1,19 @@
+﻿@model minimarket3b.Models.Producto
+
+<h2>Eliminar Producto</h2>
+
+<p>
+    ¿Desea eliminar el producto
+    <strong>@Model.Nombre</strong>?
+</p>
+
+<form asp-action="Delete" method="post">
+
+    <input type="hidden"
+           asp-for="IdProducto" />
+
+    <button type="submit">
+        Eliminar
+    </button>
+
+</form>
