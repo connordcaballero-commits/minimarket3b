@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("minimarket3b")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35a134f0945fb3d08a75c524616a6ce2ba603f9f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6da566198a4834178d8ceb822fe0723e86aa3006")]
 [assembly: System.Reflection.AssemblyProductAttribute("minimarket3b")]
 [assembly: System.Reflection.AssemblyTitleAttribute("minimarket3b")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

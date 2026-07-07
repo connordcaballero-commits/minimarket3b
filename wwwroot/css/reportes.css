@@ -186,6 +186,32 @@ body {
     font-size: 15px;
 }
 
+/*boton cerrar dia*/
+.btn-cerrar-dia {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #4F46E5;
+    color: white;
+    border: none;
+    border-radius: var(--radius, 8px);
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+    .btn-cerrar-dia:hover {
+        background: #453ecb;
+    }
+
+    .btn-cerrar-dia:disabled {
+        background: #333c5e;
+        cursor: not-allowed;
+    }
+
 /*estado sin ventas*/
 .sin-ventas {
     background: #1e2442;

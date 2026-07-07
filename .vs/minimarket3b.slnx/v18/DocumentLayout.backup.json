@@ -3,20 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\views\\reportes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:views\\reportes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\wwwroot\\css\\reportes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:wwwroot\\css\\reportes.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\models\\admininicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:models\\admininicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\controllers\\reportescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:controllers\\reportescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,63 +22,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Admin\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Admin\\Index.cshtml",
-              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
-              "ViewState": "AgIAAMMAAAAAAAAAAAAgwOkAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Reportes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reportes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Reportes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Reportes\\Index.cshtml",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwJcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-07T01:13:02.89Z",
+              "WhenOpened": "2026-07-07T02:02:36.698Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "admin.css",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css",
-              "RelativeDocumentMoniker": "wwwroot\\css\\admin.css",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css",
-              "RelativeToolTip": "wwwroot\\css\\admin.css",
-              "ViewState": "AgIAAOQAAAAAAAAAAADwvwIBAAAAAAAAAAAAAA==",
+              "Title": "reportes.css",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\reportes.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\reportes.css",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\reportes.css",
+              "RelativeToolTip": "wwwroot\\css\\reportes.css",
+              "ViewState": "AgIAAFEBAAAAAAAAAADwv28BAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-07-07T01:12:39.76Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Admininicioviewmodel.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Models\\Admininicioviewmodel.cs",
-              "RelativeDocumentMoniker": "Models\\Admininicioviewmodel.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Models\\Admininicioviewmodel.cs",
-              "RelativeToolTip": "Models\\Admininicioviewmodel.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCkAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T01:12:14.536Z",
+              "WhenOpened": "2026-07-07T02:02:12.469Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "AdminController.cs",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\AdminController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\AdminController.cs",
-              "RelativeToolTip": "Controllers\\AdminController.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAgwHIAAAABAAAAAAAAAA==",
+              "Title": "ReportesController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\ReportesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReportesController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\ReportesController.cs",
+              "RelativeToolTip": "Controllers\\ReportesController.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAgwLwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T01:11:35.3Z",
+              "WhenOpened": "2026-07-07T02:01:53.711Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }

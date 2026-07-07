@@ -39,6 +39,12 @@
         <div class="reporte-head">
             <h1>Reporte de ventas del día</h1>
             <span class="fecha-reporte">@Model.Fecha.ToString("dd/MM/yyyy")</span>
+            @if (Model.Ventas.Any())
+            {
+                <button type="button" id="btnCerrarDia" class="btn-cerrar-dia">
+                    <i class="bi bi-download"></i> Descargar PDF y cerrar día
+                </button>
+            }
         </div>
 
         @if (!Model.Ventas.Any())
@@ -90,5 +96,56 @@
             </div>
         }
     </div>
+
+    <script>
+            const btnCerrarDia = document.getElementById('btnCerrarDia');
+
+            if (btnCerrarDia) {
+                btnCerrarDia.addEventListener('click', async function () {
+                    const confirmado = confirm('Esto va a descargar el PDF del reporte de hoy y luego va a borrar las ventas de hoy de la base de datos. Esta acción no se puede deshacer. ¿Deseas continuar?');
+
+                    if (!confirmado) {
+                        return;
+                    }
+
+                    btnCerrarDia.disabled = true;
+                    btnCerrarDia.textContent = 'Generando...';
+
+                    try {
+                        const response = await fetch('/Reportes/CerrarDia', { method: 'POST' });
+                        const data = await response.json();
+
+                        if (!data.success) {
+                            alert(data.mensaje || 'No se pudo cerrar el día.');
+                            btnCerrarDia.disabled = false;
+                            btnCerrarDia.innerHTML = '<i class="bi bi-download"></i> Descargar PDF y cerrar día';
+                            return;
+                        }
+
+                        const bytes = atob(data.pdfBase64);
+                        const arreglo = new Uint8Array(bytes.length);
+                        for (let i = 0; i < bytes.length; i++) {
+                            arreglo[i] = bytes.charCodeAt(i);
+                        }
+                        const blob = new Blob([arreglo], { type: 'application/pdf' });
+                        const url = URL.createObjectURL(blob);
+
+                        const enlace = document.createElement('a');
+                        enlace.href = url;
+                        enlace.download = data.nombreArchivo;
+                        document.body.appendChild(enlace);
+                        enlace.click();
+                        document.body.removeChild(enlace);
+                        URL.revokeObjectURL(url);
+
+                        location.reload();
+                    } catch (err) {
+                        alert('Ocurrió un error al cerrar el día.');
+                        btnCerrarDia.disabled = false;
+                        btnCerrarDia.innerHTML = '<i class="bi bi-download"></i> Descargar PDF y cerrar día';
+                    }
+                });
+            }
+    </script>
 </body>
 </html>

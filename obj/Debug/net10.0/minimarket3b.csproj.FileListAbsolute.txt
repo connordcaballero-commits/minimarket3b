@@ -508,5 +508,5 @@ C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\5fodog8t
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\eutfuqwiok-{0}-uw12zlcebs-uw12zlcebs.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\oivks2zvv1-{0}-bnfmx5uzw5-bnfmx5uzw5.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\minimarket3b.sourcelink.json
-C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\b0yjoo7z4v-{0}-uopx7faa7z-uopx7faa7z.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\94u7ngnmd1-{0}-v6k3094c0t-v6k3094c0t.gz
+C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\b0yjoo7z4v-{0}-4emfbec8nn-4emfbec8nn.gz
