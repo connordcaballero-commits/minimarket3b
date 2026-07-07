@@ -15,9 +15,9 @@
     z-index: 1000;
 }
 
-.sidebar:hover {
-    width: 250px;
-}
+    .sidebar:hover {
+        width: 250px;
+    }
 
 .sidebar-head {
     display: flex;
@@ -73,30 +73,30 @@
     flex-direction: column;
 }
 
-.menu a {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    padding: 13px 22px;
-    color: #9aa0b4;
-    text-decoration: none;
-    white-space: nowrap;
-    font-size: 15px;
-    border-left: 3px solid transparent;
-    transition: background 0.2s, color 0.2s;
-}
+    .menu a {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 13px 22px;
+        color: #9aa0b4;
+        text-decoration: none;
+        white-space: nowrap;
+        font-size: 15px;
+        border-left: 3px solid transparent;
+        transition: background 0.2s, color 0.2s;
+    }
 
-.menu a i {
-    font-size: 19px;
-    flex-shrink: 0;
-    width: 22px;
-    text-align: center;
-}
+        .menu a i {
+            font-size: 19px;
+            flex-shrink: 0;
+            width: 22px;
+            text-align: center;
+        }
 
-.menu a span {
-    opacity: 0;
-    transition: opacity 0.25s;
-}
+        .menu a span {
+            opacity: 0;
+            transition: opacity 0.25s;
+        }
 
 .sidebar:hover .menu a span {
     opacity: 1;
@@ -147,40 +147,195 @@ body {
     transition: .3s;
 }
 
-.card:hover {
-    transform: translateY(-3px);
-    border-color: #4F46E5;
+    .card:hover {
+        transform: translateY(-3px);
+        border-color: #4F46E5;
+    }
+
+    .card h4 {
+        margin: 0;
+        color: #9aa0b4;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+    .card h2 {
+        margin-top: 15px;
+        color: #4ade80;
+        font-size: 34px;
+        font-weight: bold;
+    }
+
+/*encabezado del reporte*/
+.reporte-head {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 24px;
 }
 
-.card h4 {
-    margin: 0;
+    .reporte-head h1 {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 700;
+        color: white;
+    }
+
+.fecha-reporte {
     color: #9aa0b4;
-    font-size: 17px;
+    font-size: 15px;
+}
+
+/*estado sin ventas*/
+.sin-ventas {
+    background: #1e2442;
+    border: 1px solid #333c5e;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+    color: #9aa0b4;
+}
+
+    .sin-ventas i {
+        font-size: 32px;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+/*lista de ventas*/
+.lista-ventas {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.venta-card {
+    background: #1e2442;
+    border: 1px solid #333c5e;
+    border-radius: 12px;
+    padding: 16px 20px;
+    transition: .2s;
+}
+
+    .venta-card:hover {
+        border-color: #4F46E5;
+    }
+
+.venta-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #333c5e;
+    margin-bottom: 10px;
+}
+
+.venta-titulo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.venta-numero {
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+}
+
+.venta-hora {
+    color: #9aa0b4;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.venta-meta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.badge-pago {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
     font-weight: 600;
 }
 
-.card h2 {
-    margin-top: 15px;
+.badge-efectivo {
+    background: rgba(74,222,128,.15);
     color: #4ade80;
-    font-size: 34px;
-    font-weight: bold;
 }
 
-/*grafico linea*/
-.grafico-linea {
+.badge-tarjeta {
+    background: rgba(79,70,229,.18);
+    color: #8b85f0;
+}
+
+.venta-total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #4ade80;
+}
+
+.venta-detalle {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detalle-fila {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13.5px;
+    color: #c7cbe0;
+}
+
+.detalle-cantidad {
+    color: #9aa0b4;
+    margin-left: 4px;
+}
+
+.detalle-subtotal {
+    color: #e4e6f1;
+}
+
+/*total del dia*/
+.total-dia {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     background: #1e2442;
-    border: 1px solid #333c5e;
-    margin-top: 20px;
-    padding: 20px;
+    border: 1px solid #4F46E5;
     border-radius: 12px;
+    padding: 22px 26px;
+    margin-top: 20px;
 }
 
-.grafico-linea h3 {
-    color: white;
-    margin-top: 0;
+.total-dia-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
 }
 
-.grafico-linea canvas {
-    width: 100% !important;
-    height: 400px !important;
+.total-dia-label {
+    font-size: 15px;
+    color: #9aa0b4;
+}
+
+.total-dia-cantidad {
+    font-size: 13px;
+    color: #6b7190;
+}
+
+.total-dia-monto {
+    font-size: 30px;
+    font-weight: bold;
+    color: #4ade80;
 }

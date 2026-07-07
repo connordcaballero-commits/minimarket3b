@@ -1,5 +1,4 @@
-﻿@model minimarket3b.Models.DashboardViewModel
-@using System.Linq
+﻿@model minimarket3b.Models.ReporteDiarioViewModel
 @{
     Layout = null;
     var nombreUsuario = Context.Session.GetString("NombreUsuario");
@@ -36,102 +35,60 @@
 
     </div>
     <div class="contenedor">
-        <div class="cards">
 
-            <div class="card">
-                <h4>Total Ventas</h4>
-                <h2>S/ @Model.TotalVentas.ToString("N2")</h2>
-            </div>
-
-            <div class="card">
-                <h4>Total Transacciones</h4>
-                <h2>@Model.TotalTransacciones</h2>
-            </div>
-
-            <div class="card">
-                <h4>Ticket Promedio</h4>
-                <h2>S/ @Model.TicketPromedio.ToString("N2")</h2>
-            </div>
+        <div class="reporte-head">
+            <h1>Reporte de ventas del día</h1>
+            <span class="fecha-reporte">@Model.Fecha.ToString("dd/MM/yyyy")</span>
         </div>
-        <div class="grafico-linea">
 
-            <h3>Ventas Diarias</h3>
+        @if (!Model.Ventas.Any())
+        {
+            <div class="sin-ventas">
+                <i class="bi bi-receipt"></i>
+                <p>Todavía no se registran ventas hoy.</p>
+            </div>
+        }
+        else
+        {
+            <div class="lista-ventas">
+                @foreach (var venta in Model.Ventas)
+                {
+                    <div class="venta-card">
+                        <div class="venta-header">
+                            <div class="venta-titulo">
+                                <span class="venta-numero">Venta #@venta.IdVenta</span>
+                                <span class="venta-hora"><i class="bi bi-clock"></i>@venta.Fecha.ToString("hh:mm tt")</span>
+                            </div>
+                            <div class="venta-meta">
+                                <span class="badge-pago badge-@(venta.MetodoPago == "Efectivo" ? "efectivo" : "tarjeta")">
+                                    <i class="bi @(venta.MetodoPago == "Efectivo" ? "bi-cash" : "bi-credit-card")"></i>
+                                    @venta.MetodoPago
+                                </span>
+                                <span class="venta-total">S/ @venta.Total.ToString("N2")</span>
+                            </div>
+                        </div>
 
-            <canvas id="ventasDiarias"></canvas>
-        </div>
+                        <div class="venta-detalle">
+                            @foreach (var item in venta.Items)
+                            {
+                                <div class="detalle-fila">
+                                    <span class="detalle-nombre">@item.NombreProducto <span class="detalle-cantidad">x@item.Cantidad</span></span>
+                                    <span class="detalle-subtotal">S/ @item.SubTotal.ToString("N2")</span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+
+            <div class="total-dia">
+                <div class="total-dia-info">
+                    <span class="total-dia-label">Total del día</span>
+                    <span class="total-dia-cantidad">@Model.CantidadVentas venta@(Model.CantidadVentas == 1 ? "" : "s") registrada@(Model.CantidadVentas == 1 ? "" : "s")</span>
+                </div>
+                <span class="total-dia-monto">S/ @Model.TotalDia.ToString("N2")</span>
+            </div>
+        }
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script>
-
-        const etiquetas = [
-        @Html.Raw(string.Join(",", Model.VentasDiarias.Select(x => $"'{x.Fecha}'")))
-        ];
-
-        const ventas = [
-        @Html.Raw(string.Join(",", Model.VentasDiarias.Select(x => x.Total)))
-        ];
-
-        const ctx = document.getElementById('ventasDiarias');
-
-        new Chart(ctx, {
-
-        type: 'line',
-
-        data: {
-
-        labels: etiquetas,
-
-        datasets: [{
-
-        label: 'Ventas Diarias',
-
-        data: ventas,
-
-        borderColor: '#4CAF50',
-
-        backgroundColor: 'rgba(76,175,80,.2)',
-
-        borderWidth: 3,
-
-        fill: true,
-
-        tension: 0.4,
-
-        pointRadius: 5,
-
-        pointHoverRadius: 8
-
-        }]
-        },
-
-        options: {
-
-        responsive: true,
-
-        plugins: {
-
-        legend: {
-
-        display: true
-
-        }
-
-        },
-
-        scales: {
-
-        y: {
-
-        beginAtZero: true
-
-        }
-
-        }
-
-        }
-
-        });
-
-    </script>
 </body>
 </html>

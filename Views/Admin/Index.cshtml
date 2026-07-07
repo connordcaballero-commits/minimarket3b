@@ -1,4 +1,6 @@
-﻿@{
+﻿@model minimarket3b.Models.AdminInicioViewModel
+@using System.Globalization
+@{
     Layout = null;
     var nombreUsuario = Context.Session.GetString("NombreUsuario");
 }
@@ -34,8 +36,198 @@
 
     </div>
     <div class="contenido">
+
         <h1>Bienvenido, @nombreUsuario</h1>
-        <p>Panel de administración de Minimarket3B</p>
+        <p class="subtitulo">Panel de administración de Minimarket3B</p>
+
+        <div class="kpi-row">
+            <div class="kpi-card accent">
+                <div class="label">Ventas de hoy</div>
+                <div class="valor">S/ @Model.VentasHoy.ToString("N2")</div>
+            </div>
+            <div class="kpi-card">
+                <div class="label">Ventas del mes</div>
+                <div class="valor">S/ @Model.VentasMes.ToString("N2")</div>
+            </div>
+            <div class="kpi-card">
+                <div class="label">Productos activos</div>
+                <div class="valor">@Model.ProductosActivos</div>
+            </div>
+            <div class="kpi-card @(Model.StockBajoCantidad > 0 ? "alerta" : "")">
+                <div class="label">Stock bajo</div>
+                <div class="valor">@Model.StockBajoCantidad</div>
+            </div>
+        </div>
+
+        <div class="paneles-fila">
+            <div class="panel panel-grande">
+                <div class="panel-titulo">Ventas últimos 7 días</div>
+                <div style="position:relative; height:200px;">
+                    <canvas id="chartVentas7" role="img" aria-label="Ventas diarias de los últimos 7 días"></canvas>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-titulo">Ventas por categoría</div>
+                @if (Model.VentasPorCategoria.Any())
+                {
+                    <div style="position:relative; height:160px;">
+                        <canvas id="chartCategorias" role="img" aria-label="Distribución de ventas por categoría"></canvas>
+                    </div>
+                    <div class="leyenda">
+                        @{
+                            string[] colores = { "#4F46E5", "#4ade80", "#eda100", "#e34948", "#8b85f0", "#38bdf8" };
+                            int idx = 0;
+                        }
+                        @foreach (var cat in Model.VentasPorCategoria)
+                        {
+                            <span><span class="dot" style="background:@colores[idx % colores.Length];"></span>@cat.Nombre</span>
+                            idx++;
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="vacio">Aún no hay ventas registradas</p>
+                }
+            </div>
+        </div>
+
+        <div class="paneles-fila">
+            <div class="panel panel-grande">
+                <div class="panel-titulo">Top 5 productos más vendidos</div>
+                @if (Model.Top5Productos.Any())
+                {
+                    <div style="position:relative; height:220px;">
+                        <canvas id="chartTop5" role="img" aria-label="Top 5 productos más vendidos por cantidad"></canvas>
+                    </div>
+                }
+                else
+                {
+                    <p class="vacio">Aún no hay ventas registradas</p>
+                }
+            </div>
+
+            <div class="panel">
+                <div class="panel-titulo">Alerta de stock bajo</div>
+                @if (Model.StockBajo.Any())
+                {
+                    foreach (var producto in Model.StockBajo)
+                    {
+                        <div class="stock-item">
+                            <span>@producto.Nombre</span>
+                            <b>@producto.Stock uds</b>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <p class="vacio">Todo el stock está en buen nivel</p>
+                }
+            </div>
+        </div>
+
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const etiquetas7 = [
+        @Html.Raw(string.Join(",", Model.Ventas7Dias.Select(x => $"'{x.Etiqueta}'")))
+        ];
+        const ventas7 = [
+        @Html.Raw(string.Join(",", Model.Ventas7Dias.Select(x => x.Total.ToString(CultureInfo.InvariantCulture))))
+        ];
+
+        new Chart(document.getElementById('chartVentas7'), {
+        type: 'line',
+        data: {
+        labels: etiquetas7,
+        datasets: [{
+        label: 'Ventas',
+        data: ventas7,
+        borderColor: '#4F46E5',
+        backgroundColor: 'rgba(79,70,229,0.15)',
+        borderWidth: 2,
+        fill: true,
+        tension: 0.35,
+        pointRadius: 3
+        }]
+        },
+        options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+        y: { beginAtZero: true, grid: { color: '#333c5e' }, ticks: { color: '#9aa0b4' } },
+        x: { grid: { display: false }, ticks: { color: '#9aa0b4' } }
+        }
+        }
+        });
+
+        @if (Model.VentasPorCategoria.Any())
+        {
+            <text>
+                const etiquetasCat = [
+                @Html.Raw(string.Join(",", Model.VentasPorCategoria.Select(x => $"'{x.Nombre}'")))
+                ];
+                const totalesCat = [
+                @Html.Raw(string.Join(",", Model.VentasPorCategoria.Select(x => x.Total.ToString(CultureInfo.InvariantCulture))))
+                ];
+
+                new Chart(document.getElementById('chartCategorias'), {
+                type: 'doughnut',
+                data: {
+                labels: etiquetasCat,
+                datasets: [{
+                data: totalesCat,
+                backgroundColor: ['#4F46E5', '#4ade80', '#eda100', '#e34948', '#8b85f0', '#38bdf8'],
+                borderWidth: 0
+                }]
+                },
+                options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '65%',
+                plugins: { legend: { display: false } }
+                }
+                });
+            </text>
+        }
+
+        @if (Model.Top5Productos.Any())
+        {
+            <text>
+                const etiquetasTop = [
+                @Html.Raw(string.Join(",", Model.Top5Productos.Select(x => $"'{x.Nombre}'")))
+                ];
+                const cantidadesTop = [
+                @Html.Raw(string.Join(",", Model.Top5Productos.Select(x => x.Cantidad)))
+                ];
+
+                new Chart(document.getElementById('chartTop5'), {
+                type: 'bar',
+                data: {
+                labels: etiquetasTop,
+                datasets: [{
+                data: cantidadesTop,
+                backgroundColor: '#4ade80',
+                borderRadius: 4,
+                maxBarThickness: 22
+                }]
+                },
+                options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                x: { beginAtZero: true, grid: { color: '#333c5e' }, ticks: { color: '#9aa0b4' } },
+                y: { grid: { display: false }, ticks: { color: '#9aa0b4' } }
+                }
+                }
+                });
+            </text>
+        }
+    </script>
 </body>
 </html>

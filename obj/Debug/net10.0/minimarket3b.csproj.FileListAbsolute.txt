@@ -466,9 +466,7 @@ C:\Users\TOSHIBA\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\Microsoft.Extens
 C:\Users\TOSHIBA\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\Microsoft.Extensions.Logging.Abstractions.dll
 C:\Users\TOSHIBA\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\Microsoft.Extensions.Options.dll
 C:\Users\TOSHIBA\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
-C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\94u7ngnmd1-{0}-ommsez0igz-ommsez0igz.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\axk0jurecv-{0}-wr7w62pe5f-wr7w62pe5f.gz
-C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\b0yjoo7z4v-{0}-iaz7wdvtdp-iaz7wdvtdp.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\5pgn491b4f-{0}-f6je7a0971-f6je7a0971.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\LatoFont\Lato-Black.ttf
 C:\Users\user\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\LatoFont\Lato-BlackItalic.ttf
@@ -509,3 +507,6 @@ C:\Users\user\Desktop\trabajo\minimarket3b\bin\Debug\net10.0\runtimes\win-x86\na
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\5fodog8tw2-{0}-n0x9grwxdr-n0x9grwxdr.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\eutfuqwiok-{0}-uw12zlcebs-uw12zlcebs.gz
 C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\oivks2zvv1-{0}-bnfmx5uzw5-bnfmx5uzw5.gz
+C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\minimarket3b.sourcelink.json
+C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\b0yjoo7z4v-{0}-uopx7faa7z-uopx7faa7z.gz
+C:\Users\user\Desktop\trabajo\minimarket3b\obj\Debug\net10.0\compressed\94u7ngnmd1-{0}-v6k3094c0t-v6k3094c0t.gz

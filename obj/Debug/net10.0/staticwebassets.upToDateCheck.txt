@@ -1,4 +1,4 @@
-wwwroot\css\admin.css
+wwwroot\css\cajero.css
 wwwroot\css\inventario.css
 wwwroot\css\login.css
 wwwroot\css\productos.css
@@ -73,8 +73,8 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
-wwwroot\css\cajero.css
-C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\admin.css
+wwwroot\css\admin.css
+C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\cajero.css
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\inventario.css
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\login.css
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\productos.css
@@ -143,4 +143,4 @@ C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\lib\jquery\dist\jquery.slim.j
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\lib\jquery\LICENSE.txt
-C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\cajero.css
+C:\Users\user\Desktop\trabajo\minimarket3b\wwwroot\css\admin.css

@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:wwwroot\\css\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|c:\\users\\user\\desktop\\trabajo\\minimarket3b\\models\\admininicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5008C5E6-3796-31C6-D479-F53E27755150}|minimarket3b.csproj|solutionrelative:models\\admininicioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,37 +26,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Dockerfile",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Dockerfile",
-              "RelativeDocumentMoniker": "Dockerfile",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Dockerfile",
-              "RelativeToolTip": "Dockerfile",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-07-06T13:27:28.373Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAgwOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-07T01:13:02.89Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": ".gitignore",
-              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\.gitignore",
-              "RelativeDocumentMoniker": ".gitignore",
-              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\.gitignore",
-              "RelativeToolTip": ".gitignore",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-07-06T13:12:06.61Z",
+              "Title": "admin.css",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\admin.css",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\wwwroot\\css\\admin.css",
+              "RelativeToolTip": "wwwroot\\css\\admin.css",
+              "ViewState": "AgIAAOQAAAAAAAAAAADwvwIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-07-07T01:12:39.76Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admininicioviewmodel.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Models\\Admininicioviewmodel.cs",
+              "RelativeDocumentMoniker": "Models\\Admininicioviewmodel.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Models\\Admininicioviewmodel.cs",
+              "RelativeToolTip": "Models\\Admininicioviewmodel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T01:12:14.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\trabajo\\minimarket3b\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAgwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T01:11:35.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
